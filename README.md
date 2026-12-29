@@ -14,11 +14,11 @@ logs → detection → SIEM → incident response.**
 ![Wazuh](https://img.shields.io/badge/SIEM-Wazuh-3BB5E8)
 ![MITRE](https://img.shields.io/badge/MITRE-ATT%26CK-C8102E)
 
-**👇 Choose a language · Тилни танланг · Выберите язык**
+**👇 Click a language to open · Тилни босинг · Нажмите на язык**
 
 </div>
 
-<details open>
+<details>
 <summary><h2>🇬🇧 English</h2></summary>
 
 ### 🎯 What this lab is
