@@ -14,12 +14,12 @@ logs → detection → SIEM → incident response.**
 ![Wazuh](https://img.shields.io/badge/SIEM-Wazuh-3BB5E8)
 ![MITRE](https://img.shields.io/badge/MITRE-ATT%26CK-C8102E)
 
-**👇 Click a language to open · Тилни босинг · Нажмите на язык**
+<sub>👇 Click a language to open · Тилни танлаб босинг · Нажмите на язык, чтобы открыть</sub>
 
 </div>
 
 <details>
-<summary><h2>🇬🇧 English</h2></summary>
+<summary><img height="44" src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7__ENGLISH-Read_in_English__%E2%96%BE-0969da?style=for-the-badge&labelColor=1f2328" alt="English"></summary>
 
 ### 🎯 What this lab is
 
@@ -111,7 +111,7 @@ No real company, school or personal data is used in this lab or in these write-u
 </details>
 
 <details>
-<summary><h2>🇺🇿 Ўзбекча</h2></summary>
+<summary><img height="44" src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%BF__%D0%8E%D0%97%D0%91%D0%95%D0%9A%D0%A7%D0%90-%D0%8E%D0%B7%D0%B1%D0%B5%D0%BA%D1%87%D0%B0_%D1%9E%D2%9B%D0%B8%D1%88__%E2%96%BE-1eb53a?style=for-the-badge&labelColor=1f2328" alt="Ўзбекча"></summary>
 
 ### 🎯 Бу лаборатория нима
 
@@ -203,7 +203,7 @@ blue-team-homelab/
 </details>
 
 <details>
-<summary><h2>🇷🇺 Русский</h2></summary>
+<summary><img height="44" src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA__%D0%A0%D0%A3%D0%A1%D0%A1%D0%9A%D0%98%D0%99-%D0%A7%D0%B8%D1%82%D0%B0%D1%82%D1%8C_%D0%BD%D0%B0_%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%BC__%E2%96%BE-d52b1e?style=for-the-badge&labelColor=1f2328" alt="Русский"></summary>
 
 ### 🎯 Что это за лаборатория
 
