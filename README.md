@@ -14,7 +14,9 @@ logs → detection → SIEM → incident response.**
 ![Wazuh](https://img.shields.io/badge/SIEM-Wazuh-3BB5E8)
 ![MITRE](https://img.shields.io/badge/MITRE-ATT%26CK-C8102E)
 
-🌐 **English** · [Ўзбекча ↓](#-ўзбекча-қисқача)
+<a href="README.md"><img src="https://img.shields.io/badge/🇬🇧-English-2ea44f?style=for-the-badge" alt="English"></a>
+<a href="README.uz.md"><img src="https://img.shields.io/badge/🇺🇿-%D0%8E%D0%B7%D0%B1%D0%B5%D0%BA%D1%87%D0%B0-555?style=for-the-badge" alt="Ўзбекча"></a>
+<a href="README.ru.md"><img src="https://img.shields.io/badge/🇷🇺-%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-555?style=for-the-badge" alt="Русский"></a>
 
 </div>
 
@@ -95,7 +97,7 @@ and `ubuntu01`. The rest is added week by week.
 
 ```
 blue-team-homelab/
-├── README.md              ← you are here
+├── README.md / .uz.md / .ru.md   ← front page (EN / UZ / RU)
 └── week01/
     ├── README.md          ← full write-up (EN)
     ├── README.uz.md       ← full write-up (UZ, Cyrillic)
@@ -106,26 +108,3 @@ blue-team-homelab/
 
 All attacks run **only** against virtual machines I own, on an isolated network.
 No real company, school or personal data is used in this lab or in these write-ups.
-
----
-
-<details>
-<summary><b>🇺🇿 Ўзбекча (қисқача)</b></summary>
-
-### Ўзбекча (қисқача)
-
-Бу менинг шахсий **SOC / Blue Team** лабораториям. 6+ йиллик дастурчилик тажрибасидан
-кейин киберхавфсизликка ўтяпман. Ҳар ҳафта битта кичик «компания тармоғи» қисмини
-қураман, уни **фақат ўзимнинг изоляцияланган лабораториямда** ҳужумга учратаман ва ҳужум
-логларда қандай кўринишини, уни қандай аниқлашни ёзиб бораман.
-
-| Ҳафта | Мавзу | Ҳолат |
-|:---:|---|:---:|
-| 1 | Лаборатория асоси, Linux логлари, SSH brute-force'ни аниқлаш | ✅ [Ўқиш](week01/README.uz.md) |
-| 2 | Windows Event Logs + Sysmon | 🔜 |
-| 3 | Wazuh SIEM | ⏳ |
-| 4 | MITRE ATT&CK + Atomic Red Team | ⏳ |
-
-Барча ҳужумлар фақат ўзимга тегишли виртуал машиналарда бажарилади.
-
-</details>
