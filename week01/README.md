@@ -1,5 +1,7 @@
 # Week 1: Lab foundation and Linux log analysis
 
+🌐 **English** · [Ўзбекча](README.uz.md)
+
 **Goal:** build an isolated KVM lab, deploy a first Linux server, practise snapshot recovery,
 and detect an SSH brute-force attempt from logs.
 
