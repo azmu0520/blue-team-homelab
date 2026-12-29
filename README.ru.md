@@ -14,7 +14,7 @@
 ![Wazuh](https://img.shields.io/badge/SIEM-Wazuh-3BB5E8)
 ![MITRE](https://img.shields.io/badge/MITRE-ATT%26CK-C8102E)
 
-<a href="README.md"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_ENGLISH-open_%E2%86%97-57606a?style=for-the-badge&labelColor=1f2328" alt="ENGLISH"></a>&nbsp;<a href="README.uz.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%BF_%D0%8E%D0%97%D0%91%D0%95%D0%9A%D0%A7%D0%90-open_%E2%86%97-57606a?style=for-the-badge&labelColor=1f2328" alt="ЎЗБЕКЧА"></a>&nbsp;<a href="README.ru.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D0%A3%D0%A1%D0%A1%D0%9A%D0%98%D0%99-%E2%9C%94_selected-d52b1e?style=for-the-badge&labelColor=1f2328" alt="РУССКИЙ"></a>
+<a href="README.en.md"><img src="https://img.shields.io/badge/%F0%9F%87%AC%F0%9F%87%A7_ENGLISH-open_%E2%86%97-57606a?style=for-the-badge&labelColor=1f2328" alt="ENGLISH"></a>&nbsp;<a href="README.uz.md"><img src="https://img.shields.io/badge/%F0%9F%87%BA%F0%9F%87%BF_%D0%8E%D0%97%D0%91%D0%95%D0%9A%D0%A7%D0%90-open_%E2%86%97-57606a?style=for-the-badge&labelColor=1f2328" alt="ЎЗБЕКЧА"></a>&nbsp;<a href="README.ru.md"><img src="https://img.shields.io/badge/%F0%9F%87%B7%F0%9F%87%BA_%D0%A0%D0%A3%D0%A1%D0%A1%D0%9A%D0%98%D0%99-%E2%9C%94_selected-d52b1e?style=for-the-badge&labelColor=1f2328" alt="РУССКИЙ"></a>
 
 </div>
 
