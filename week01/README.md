@@ -89,7 +89,15 @@ investigated on `ubuntu01`.
 
 ## 6. What I learned (in my own words)
 
-- _TODO: 3–5 sentences, written by me_
+- An isolated network is the simplest form of segmentation: my lab VMs can reach the host but
+  not the internet or my home LAN, and I proved it from the installer and `motd` errors.
+- A snapshot is not a backup. Both are point-in-time copies, but a snapshot lives inside the
+  same disk file, so if the disk is lost or encrypted, the snapshot is lost too.
+- Restoring a snapshot is fast (< 2 min), but it also wipes the logs of the compromised state.
+  In a real incident: preserve evidence first, then recover, and send logs to a SIEM.
+- "Inactive" does not always mean "off": Ubuntu starts `sshd` on demand through `ssh.socket`.
+- Numbers from one log source can mislead (`auth.log` showed 5 lines, journald showed 6
+  events), so I always cross-check a second source before writing a conclusion.
 
 ## 7. Problems I hit
 
